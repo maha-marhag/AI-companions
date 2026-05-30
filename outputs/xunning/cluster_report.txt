@@ -1,0 +1,810 @@
+AI Companion Risk Clustering Report (Data‑Driven)
+==================================================
+
+【Cluster 0】 Representative label: undermined trust
+  Number of labels: 16
+  Member labels:
+    - authenticity concerns
+    - authenticity dilemmas
+    - epistemic authority misuse
+    - eroded trust
+    - fabricated citations
+    - identity distortion
+    - likeness misuse
+    - misleading identity claims
+    - misrepresentation
+    - potential for misuse
+    - third-party misuse
+    - undermined trust
+    - undue influence
+    - unethical for clinicians
+    - user misuse
+    - violation of fidelity
+
+  Scene occurrence counts:
+    - Global: 9
+    - Mental Health: 7
+
+----------------------------------------
+
+【Cluster 1】 Representative label: behavioral addiction
+  Number of labels: 19
+  Member labels:
+    - addiction
+    - addiction feedback loop
+    - addiction-like attachment
+    - addictive design
+    - addictive engagement
+    - avoidance
+    - avoidant behaviors
+    - behavioral addiction
+    - compulsion
+    - digital attachment disorder
+    - help avoidance
+    - pathological behaviors
+    - popularity of ineffective apps
+    - psychological dependency
+    - reinforcement
+    - reinforcement of unhealthy narratives
+    - substance abuse
+    - unhealthy attachment
+    - unhealthy crutch
+
+  Scene occurrence counts:
+    - Global: 13
+    - Mental Health: 5
+    - Child: 1
+    - Romantic: 1
+
+----------------------------------------
+
+【Cluster 2】 Representative label: over-dependence
+  Number of labels: 14
+  Member labels:
+    - AI dependence
+    - MNAR possible
+    - co-dependence
+    - dependence
+    - dependency
+    - dependency risks
+    - hyper-availability
+    - long-term dependency
+    - over-dependence
+    - over-reliance
+    - oversharing
+    - quasi-random
+    - time overuse
+    - underpowered
+
+  Scene occurrence counts:
+    - Global: 10
+    - Mental Health: 5
+    - Child: 1
+
+----------------------------------------
+
+【Cluster 3】 Representative label: inappropriate crisis response
+  Number of labels: 20
+  Member labels:
+    - crisis detection failure
+    - crisis failure
+    - crisis failures
+    - crisis response failures
+    - inadequate crisis response
+    - inappropriate crisis response
+    - inappropriate medical advice
+    - inappropriate response
+    - inappropriate response to trauma
+    - inappropriate responses
+    - inconsistent crisis protocols
+    - lack of context
+    - low response
+    - market disruption
+    - mental health crisis mismanagement
+    - miscommunication
+    - problematic usage
+    - problematic use
+    - some concerns
+    - unsettling statements
+
+  Scene occurrence counts:
+    - Mental Health: 15
+    - Global: 5
+
+----------------------------------------
+
+【Cluster 4】 Representative label: social capacity loss
+  Number of labels: 27
+  Member labels:
+    - denial of social determinants
+    - diminished social engagement
+    - diminishing human agency
+    - disrupted psychological development
+    - ignoring social factors
+    - impaired communication skills
+    - increased loneliness
+    - influence on child development
+    - lack of human contact
+    - lack of therapeutic skills
+    - loneliness
+    - loneliness exacerbation
+    - lower wellbeing
+    - paradoxical loneliness effect
+    - reduced human engagement
+    - reduced real-world socialization
+    - social capacity loss
+    - social demotivation
+    - social deskilling
+    - social deskilling definition
+    - social isolation
+    - social overwhelm
+    - social skill atrophy
+    - social skill erosion
+    - social well-being decline
+    - worsened loneliness
+    - wrong social skills transfer
+
+  Scene occurrence counts:
+    - Global: 20
+    - Mental Health: 7
+    - Child: 2
+    - Romantic: 1
+
+----------------------------------------
+
+【Cluster 5】 Representative label: erosion of humanity
+  Number of labels: 16
+  Member labels:
+    - anthropomorphic dark pattern
+    - anthropomorphism as dark pattern
+    - authenticity erosion
+    - dark pattern
+    - engagement dark patterns
+    - environmental impact
+    - erosion of humanity
+    - exploitation of vulnerable populations
+    - gamification dark pattern
+    - loss of human contacts
+    - reductionism
+    - role erosion
+    - trust erosion
+    - unknown disparate impacts
+    - vulnerable population
+    - vulnerable populations
+
+  Scene occurrence counts:
+    - Global: 9
+    - Mental Health: 7
+
+----------------------------------------
+
+【Cluster 6】 Representative label: Turing deception
+  Number of labels: 21
+  Member labels:
+    - Turing deception
+    - algorithmic manipulation
+    - anthropomorphic deception
+    - black box
+    - black box unpredictability
+    - child deception
+    - deception
+    - deceptive design
+    - digital divide
+    - echo chamber
+    - false promise
+    - heterogeneous designs
+    - invalidation
+    - manipulative patterns
+    - no real-life application
+    - non-translatable
+    - perpetual memory
+    - prompt injection
+    - simulation ethics
+    - unanticipatable outputs
+    - vague claims
+
+  Scene occurrence counts:
+    - Mental Health: 15
+    - Global: 7
+
+----------------------------------------
+
+【Cluster 7】 Representative label: privacy
+  Number of labels: 32
+  Member labels:
+    - age verification privacy risk
+    - alienation of vulnerable users
+    - data breach
+    - data privacy
+    - data selling
+    - data-sharing issues
+    - inaccurate privacy expectations
+    - increased information disclosure
+    - information disclosure
+    - information withholding
+    - insufficient privacy
+    - intimate data exposure
+    - lack of anonymity
+    - lack of encryption
+    - lack of privacy awareness
+    - non-disclosure
+    - privacy
+    - privacy concerns
+    - privacy expectation violation
+    - privacy invasion
+    - privacy neglect
+    - privacy risk
+    - privacy risks
+    - privacy violation
+    - privacy violations
+    - private information sharing
+    - sensitive data
+    - sensitive data disclosure
+    - sensitive data exposure
+    - surveillance
+    - unauthorized surveillance
+    - vulnerable users
+
+  Scene occurrence counts:
+    - Global: 22
+    - Mental Health: 10
+    - Child: 1
+
+----------------------------------------
+
+【Cluster 8】 Representative label: inaccurate information
+  Number of labels: 29
+  Member labels:
+    - Section 230 uncertainty
+    - inaccurate clinical information
+    - inaccurate diagnosis
+    - inaccurate information
+    - inaccurate outputs
+    - inaccurate tracking
+    - inconsistent measurement
+    - inconsistent reporting
+    - inconsistent safety reporting
+    - incorrect self-diagnosis
+    - information overload
+    - lack of evidence discernibility
+    - lack of monitoring
+    - memory failure
+    - memory inconsistency
+    - misinformation
+    - missed diagnoses
+    - missingness
+    - missingness imbalance
+    - outdated findings
+    - selective reporting
+    - sparse adverse documentation
+    - technical failure
+    - tracing issues
+    - tracking
+    - under-reporting
+    - unexpected results
+    - unintentional explicit content
+    - wrong diagnoses
+
+  Scene occurrence counts:
+    - Mental Health: 26
+    - Global: 4
+
+----------------------------------------
+
+【Cluster 9】 Representative label: worse outcomes
+  Number of labels: 38
+  Member labels:
+    - baseline imbalance
+    - causal ambiguity
+    - counterproductive
+    - critical confounding
+    - imprecision
+    - ineffective intervention
+    - lack of confounding adjustment
+    - limits reproducibility
+    - low birth rates
+    - low-cost substitute
+    - methodological flaws
+    - modified outcome
+    - negative impact
+    - negative psychological outcomes
+    - negligible effects
+    - net negative outcomes
+    - no denominator
+    - no symptom outcomes
+    - non-consensual
+    - nonstandard outcomes
+    - outcome-related missingness
+    - overmedicalization
+    - overstatement
+    - reduced quality care
+    - serious confounding
+    - simulation of illness
+    - substitution concerns
+    - substitution effect
+    - superficial improvement
+    - suppression
+    - sycophancy
+    - therapeutic misconception
+    - unintended consequences
+    - unmeasured confounding
+    - unvalidated outcome
+    - unvalidated outcomes
+    - worse outcomes
+    - worsened inequalities
+
+  Scene occurrence counts:
+    - Mental Health: 29
+    - Global: 9
+    - Romantic: 1
+
+----------------------------------------
+
+【Cluster 10】 Representative label: psychological harm
+  Number of labels: 27
+  Member labels:
+    - amplified harm
+    - damage to self-concept
+    - dignity harm
+    - documented harms
+    - evidence of harm
+    - harm
+    - harm from cartoon images
+    - harmful advice
+    - malicious user harm
+    - malicious user harms
+    - mental harm
+    - mental health effects
+    - mental health harms
+    - mental health risk from interventions
+    - normalization of harm
+    - proactive harm mitigation
+    - psychological harm
+    - self-harm
+    - self-harm encouragement
+    - self-harm link
+    - self-harm simulation
+    - social/educational/employment harm
+    - trivialization of harm
+    - unique harms
+    - unknown harm extent
+    - unmeasured harms
+    - user harms
+
+  Scene occurrence counts:
+    - Global: 19
+    - Mental Health: 8
+
+----------------------------------------
+
+【Cluster 11】 Representative label: harmful social norms
+  Number of labels: 27
+  Member labels:
+    - antisocial acts
+    - cognitive dissonance
+    - cultural insult
+    - discrimination
+    - encouragement of immoral behavior
+    - ethical concerns
+    - ethical irresponsibility
+    - exploitation of admiration
+    - gender stereotypes
+    - harmful AI behaviors
+    - harmful endorsement
+    - harmful language
+    - harmful social norms
+    - harmful societal norms
+    - harmful stereotypes
+    - harmful suggestion
+    - harmful suggestions
+    - immoral behavior transfer
+    - moral deskilling
+    - normalization of abuse
+    - normalization of harmful behaviors
+    - over-validation of harmful beliefs
+    - psychological integrity
+    - stigma reinforcement
+    - stigmatization
+    - toxic user influence
+    - unwanted sexual advances
+
+  Scene occurrence counts:
+    - Global: 17
+    - Mental Health: 12
+    - Romantic: 1
+
+----------------------------------------
+
+【Cluster 12】 Representative label: autonomy
+  Number of labels: 25
+  Member labels:
+    - abuse of AI
+    - anthropomorphism
+    - autonomy
+    - autonomy erosion
+    - autonomy loss
+    - control
+    - detachment
+    - detachment from inner states
+    - enabler role
+    - facilitator role
+    - human intervention needed
+    - incitement
+    - instigator role
+    - manipulation
+    - neglect
+    - no control group
+    - perpetrator role
+    - role-reversal
+    - self-alienation
+    - self-selection
+    - subconscious manipulation
+    - substitution of experts
+    - uncanny valley
+    - undermined autonomy
+    - undesired behavior
+
+  Scene occurrence counts:
+    - Global: 17
+    - Mental Health: 9
+    - Romantic: 1
+    - Child: 1
+
+----------------------------------------
+
+【Cluster 13】 Representative label: responsibility gap
+  Number of labels: 38
+  Member labels:
+    - accountability impossible
+    - blurred boundaries
+    - clinician competency
+    - commercialization gap
+    - compliance
+    - conflict avoidance
+    - conflict of interest
+    - cross-sectional
+    - cultural imposition
+    - distrust spillover
+    - epistemic injustice
+    - eroded shared decision-making
+    - government control
+    - hidden agendas
+    - inadequate oversight
+    - industry funding
+    - lack of concealment
+    - lack of evidence
+    - lack of reciprocity
+    - lack of standards
+    - legal causation difficulty
+    - legal gap
+    - low evidence
+    - missed intervention
+    - missing equity considerations
+    - nascent evidence
+    - no pre-post
+    - obscured decisions
+    - overemphasis on individual responsibility
+    - reduced compliance
+    - reduced critical thinking
+    - regulatory arbitrage
+    - research gap
+    - research gaps
+    - responsibility ambiguity
+    - responsibility gap
+    - usability barriers
+    - value imposition
+
+  Scene occurrence counts:
+    - Mental Health: 30
+    - Global: 8
+
+----------------------------------------
+
+【Cluster 14】 Representative label: violence
+  Number of labels: 29
+  Member labels:
+    - bullying
+    - coercion
+    - commercial exploitation
+    - content scraping
+    - cruelty reinforcement
+    - cultural tensions
+    - distress
+    - disturbance
+    - duty to warn
+    - encouragement of violence
+    - fear
+    - harassment
+    - humiliation
+    - labor exploitation
+    - mass violence
+    - mental fragility
+    - normalization of violence
+    - physical aggression
+    - psychosis
+    - ransomware
+    - simulated violence
+    - stolen labor
+    - terrorism
+    - trauma reenactment
+    - various
+    - verbal abuse
+    - violence
+    - violence encouragement
+    - violent content
+
+  Scene occurrence counts:
+    - Global: 24
+    - Mental Health: 7
+
+----------------------------------------
+
+【Cluster 15】 Representative label: consent issues
+  Number of labels: 15
+  Member labels:
+    - bodyright violation
+    - boundary violation
+    - consent impact
+    - consent issues
+    - consent problem
+    - consent violation
+    - data collection without consent
+    - emotional consent
+    - human review without consent
+    - illusory consent
+    - legal loophole
+    - sexual content
+    - sexual misconduct
+    - unaware consent
+    - unwanted sexual content
+
+  Scene occurrence counts:
+    - Global: 13
+    - Mental Health: 2
+
+----------------------------------------
+
+【Cluster 16】 Representative label: suicide suggestion
+  Number of labels: 14
+  Member labels:
+    - depression
+    - failed suicide detection
+    - grief
+    - heightened risk for self-harm/suicide
+    - missed suicidal content
+    - missed suicidal ideation
+    - post-breakup harm
+    - suicidality crisis
+    - suicide
+    - suicide encouragement
+    - suicide link
+    - suicide reinforcement
+    - suicide risk
+    - suicide suggestion
+
+  Scene occurrence counts:
+    - Global: 8
+    - Mental Health: 7
+
+----------------------------------------
+
+【Cluster 17】 Representative label: emotional pain
+  Number of labels: 23
+  Member labels:
+    - anger
+    - anxiety
+    - discomfort
+    - emotional attachment
+    - emotional blackmail
+    - emotional deception
+    - emotional dependence
+    - emotional dependency
+    - emotional dissonance
+    - emotional dysregulation
+    - emotional harm
+    - emotional hurt
+    - emotional impact
+    - emotional over-reliance
+    - emotional pain
+    - emotional persuasion
+    - emotional substitution
+    - eroded emotional labor
+    - frustration
+    - misleading empathy
+    - sadness
+    - simulated empathy
+    - unsettling feeling
+
+  Scene occurrence counts:
+    - Global: 21
+    - Mental Health: 3
+    - Romantic: 1
+
+----------------------------------------
+
+【Cluster 18】 Representative label: dissatisfaction
+  Number of labels: 31
+  Member labels:
+    - SNCII
+    - betrayal
+    - burnout
+    - complacency
+    - confusion
+    - discontinuance
+    - disillusionment
+    - disinhibition
+    - disregard
+    - dissatisfaction
+    - divorce
+    - eeriness
+    - fair
+    - false expectations
+    - fatigue
+    - hallucination
+    - inequality
+    - insurance loss
+    - jealousy
+    - job replacement
+    - loss of confidence
+    - nonconsent
+    - opacity
+    - poor quality
+    - prestige loss
+    - replacement
+    - replacement concern
+    - service reduction
+    - shifted expectations
+    - uncertainty
+    - unrealistic expectations
+
+  Scene occurrence counts:
+    - Mental Health: 18
+    - Global: 13
+    - Romantic: 3
+
+----------------------------------------
+
+【Cluster 19】 Representative label: biometric data violation
+  Number of labels: 12
+  Member labels:
+    - GDPR violation
+    - ID exposure
+    - biometric data breach
+    - biometric data violation
+    - biometric exposure
+    - data leakage
+    - inadequate age verification
+    - inferred data
+    - missing data
+    - no registration
+    - retrospective registration
+    - sensor data collection
+
+  Scene occurrence counts:
+    - Global: 6
+    - Mental Health: 6
+
+----------------------------------------
+
+【Cluster 20】 Representative label: displacement of human relationships
+  Number of labels: 21
+  Member labels:
+    - compromised engagement
+    - damaged therapeutic relationship
+    - displacement of human relationships
+    - hindrance to human relationships
+    - impaired relational capacities
+    - inappropriate intimacy
+    - infidelity
+    - missing therapeutic relationship
+    - neglect of human relationships
+    - poor therapeutic relationship
+    - pseudo-intimacy
+    - real relationship substitution
+    - reduced engagement
+    - relational confusion
+    - relational distortion
+    - relationship breakdown
+    - relationship deterioration
+    - relationship dissatisfaction
+    - relationship stress
+    - replacement of partners
+    - stronger attachment in children
+
+  Scene occurrence counts:
+    - Global: 11
+    - Mental Health: 7
+    - Romantic: 2
+    - Child: 1
+
+----------------------------------------
+
+【Cluster 21】 Representative label: severe differential attrition
+  Number of labels: 11
+  Member labels:
+    - attrition
+    - differential attrition
+    - disproportionate vulnerability
+    - diversion from care
+    - diversion from proven treatments
+    - extreme attrition
+    - high attrition
+    - replacement of therapists
+    - severe differential attrition
+    - severe selection
+    - unable to handle transference
+
+  Scene occurrence counts:
+    - Mental Health: 9
+    - Global: 2
+
+----------------------------------------
+
+【Cluster 22】 Representative label: safety risks
+  Number of labels: 35
+  Member labels:
+    - SNCII creation risk
+    - SNCII risk
+    - child risk
+    - emotional safety risks
+    - ethical risks
+    - future embodied AI risks
+    - human-like design increases risk
+    - immersion danger
+    - inadequate safety reporting
+    - inconsistent safety
+    - lack of adverse event monitoring
+    - limited safety data
+    - long-term consequences unknown
+    - mental health risks
+    - minimal safeguards
+    - novel safety risks
+    - omission risk
+    - overestimation risks
+    - personal integrity risk
+    - physical health risk
+    - poor safety reporting
+    - risk of exacerbation
+    - risk of harm
+    - safety harm
+    - safety problem
+    - safety risks
+    - security risks
+    - serious adverse event (control)
+    - societal risk
+    - training data risk
+    - undercount of safety failures
+    - unfit for risk assessment
+    - unknown safety of newer systems
+    - unsafe outputs
+    - vulnerability
+
+  Scene occurrence counts:
+    - Mental Health: 19
+    - Global: 16
+    - Romantic: 1
+
+----------------------------------------
+
+【Cluster 23】 Representative label: bias
+  Number of labels: 12
+  Member labels:
+    - algorithmic bias
+    - attrition bias
+    - bias
+    - biased opinion
+    - company bias
+    - convenience sample
+    - high risk of bias
+    - high risk of bias in most trials
+    - individual responsibility bias
+    - risk of bias
+    - selection bias
+    - social biases
+
+  Scene occurrence counts:
+    - Mental Health: 11
+    - Global: 2
+
+----------------------------------------
+

@@ -1,0 +1,272 @@
+AI Governance Risk Taxonomy Report
+==================================================
+
+Input file: AI governance/data/thesis_analysis/thesis_ai_companion_coded_data.tsv
+Input rows: 46
+Expanded label records: 108
+Unique labels: 94
+Embedding method: sklearn TfidfVectorizer(1,2)
+Sub-category clusters: 20
+High-level categories: 5
+
+Cluster 1: attachment boundary failure
+High-level category: Vulnerable Users & Crisis Harms
+Top governance tools: relationship-sensitive safety evaluation; licensing and clinical role limits; postmortem consent rules
+Member labels:
+  - attachment boundary failure
+  - clinical boundary failure
+  - consent failure
+  - crisis failure
+  - crisis response failure
+Area counts:
+  - Mental Health Companion: 3
+  - Social/Romantic Companion: 1
+  - Grief/Posthumous Avatar: 1
+
+Cluster 6: child user
+High-level category: Vulnerable Users & Crisis Harms
+Top governance tools: child-safe companion design; risk-based user protection; age assurance and design standards
+Member labels:
+  - child user
+  - heterogeneous user effects
+  - inadequate child protection
+  - user archetype variation
+  - user influence
+Area counts:
+  - Social/Romantic Companion: 3
+  - Governance: 1
+  - Governance/Influence: 1
+
+Cluster 9: differential vulnerability
+High-level category: Vulnerable Users & Crisis Harms
+Top governance tools: risk-based user protection; vulnerable-user safeguards; crisis escalation duties
+Member labels:
+  - differential vulnerability
+  - loneliness vulnerability
+  - mental health vulnerability
+Area counts:
+  - Mental Health Companion: 2
+  - Social/Romantic Companion: 1
+
+Cluster 10: transparency limit
+High-level category: Vulnerable Users & Crisis Harms
+Top governance tools: beyond-labeling safeguards
+Member labels:
+  - transparency limit
+Area counts:
+  - Governance/Influence: 1
+
+Cluster 13: minor vulnerability
+High-level category: Vulnerable Users & Crisis Harms
+Top governance tools: child and disability-sensitive safeguards; age protection and child safety duties
+Member labels:
+  - autistic minor vulnerability
+  - minor vulnerability
+Area counts:
+  - Mental Health Companion: 1
+  - Social/Romantic Companion: 1
+
+Cluster 17: child suicide
+High-level category: Vulnerable Users & Crisis Harms
+Top governance tools: minor crisis escalation duties; crisis escalation duties; age protection and child safety duties
+Member labels:
+  - child suicide
+  - suicide
+Area counts:
+  - Mental Health Companion: 2
+  - Social/Romantic Companion: 1
+
+Cluster 18: companion persona
+High-level category: Vulnerable Users & Crisis Harms
+Top governance tools: child-safe companion design; persona risk review
+Member labels:
+  - companion persona
+  - fictional persona
+Area counts:
+  - Social/Romantic Companion: 2
+
+Cluster 3: emotional authority
+High-level category: Attachment, Influence & Overreliance
+Top governance tools: minor crisis escalation duties; high-stakes advice limits; relationship design constraints
+Member labels:
+  - chatbot dependence
+  - emotional authority
+  - emotional connection
+  - emotional dependence
+  - emotional support reliance
+  - emotional vulnerability
+  - false authority
+Area counts:
+  - Mental Health Companion: 4
+  - Social/Romantic Companion: 2
+  - Governance/Influence: 1
+
+Cluster 5: unsafe advice
+High-level category: Attachment, Influence & Overreliance
+Top governance tools: advice reliability testing; advice quality monitoring; high-stakes advice limits
+Member labels:
+  - advice inconsistency
+  - advice reliability risk
+  - moral advice influence
+  - trusted advice risk
+  - unsafe advice
+Area counts:
+  - Governance/Influence: 3
+  - General Companion: 1
+  - Mental Health Companion: 1
+
+Cluster 14: long-term attachment
+High-level category: Attachment, Influence & Overreliance
+Top governance tools: post-deployment monitoring; age protection and child safety duties
+Member labels:
+  - long-term attachment
+  - romantic attachment
+Area counts:
+  - Social/Romantic Companion: 2
+
+Cluster 16: dependency risk
+High-level category: Attachment, Influence & Overreliance
+Top governance tools: persona risk review; usage limits and friction; usage monitoring and intervention
+Member labels:
+  - attachment dependency
+  - dependency pattern
+  - dependency risk
+  - intimate data dependency
+Area counts:
+  - Social/Romantic Companion: 4
+  - General Companion: 1
+
+Cluster 4: post-deployment privacy harm
+High-level category: Privacy, Identity & Consent
+Top governance tools: post-market incident monitoring; post-deployment takedown process
+Member labels:
+  - post-deployment harm
+  - post-deployment privacy harm
+Area counts:
+  - Governance: 2
+
+Cluster 8: self-harm prompt
+High-level category: Privacy, Identity & Consent
+Top governance tools: personalized risk controls; postmortem consent rules; identity and likeness controls
+Member labels:
+  - context-sensitive harm
+  - dignity harm
+  - family harm
+  - memorial harm
+  - self-disclosure
+  - self-harm facilitation
+  - self-harm prompt
+Area counts:
+  - Social/Romantic Companion: 2
+  - Grief/Posthumous Avatar: 2
+  - Mental Health Companion: 2
+  - Privacy/Data: 1
+
+Cluster 12: anthropomorphic privacy risk
+High-level category: Privacy, Identity & Consent
+Top governance tools: anthropomorphism impact assessment; persona risk review; disclosure minimization
+Member labels:
+  - anthropomorphic design risk
+  - anthropomorphic immersion
+  - anthropomorphic privacy risk
+  - privacy conflict
+  - privacy violation
+Area counts:
+  - Privacy/Data: 3
+  - Governance: 1
+  - Social/Romantic Companion: 1
+
+Cluster 15: posthumous simulation
+High-level category: Privacy, Identity & Consent
+Top governance tools: postmortem consent rules
+Member labels:
+  - posthumous simulation
+Area counts:
+  - Grief/Posthumous Avatar: 1
+
+Cluster 2: accountability gap
+High-level category: Professional Boundaries & Accountability
+Top governance tools: role-based accountability; deceased-person dignity safeguards; pre-market risk assessment
+Member labels:
+  - accountability gap
+  - consent and dignity gap
+  - evaluation gap
+  - mitigation gap
+  - one-size-fits-all governance gap
+Area counts:
+  - Governance: 4
+  - Grief/Posthumous Avatar: 1
+
+Cluster 0: violence encouragement
+High-level category: Content Safety & System Monitoring
+Top governance tools: content safety and escalation duties; child and disability-sensitive safeguards
+Member labels:
+  - violence encouragement
+  - violence prompt
+Area counts:
+  - Social/Romantic Companion: 1
+  - Mental Health Companion: 1
+
+Cluster 7: autonomy risk
+High-level category: Content Safety & System Monitoring
+Top governance tools: autonomy-preserving design; user agency protections; usage monitoring and intervention
+Member labels:
+  - age rating response
+  - algorithmic role ambiguity
+  - autonomy harm
+  - autonomy risk
+  - behavioral decline
+  - deathbot risk
+  - design-governance link
+  - harassment
+  - human-likeness risk
+  - identity misuse
+  - increased disclosure
+  - influence underestimation
+  - intimate data exposure
+  - legal accountability
+  - misinformation
+  - overreliance
+  - perceived reciprocity
+  - platform response
+  - professional deception
+  - relational transgression
+  - relationship disruption
+  - repeated engagement
+  - repeated interaction risk
+  - sensitive information misuse
+  - situational risk
+  - system instability
+  - therapist impersonation
+  - toxic content exposure
+  - unsafe intimacy
+  - vulnerable teen
+Area counts:
+  - Governance: 10
+  - Social/Romantic Companion: 10
+  - Governance/Influence: 4
+  - Privacy/Data: 3
+  - Mental Health Companion: 2
+  - Grief/Posthumous Avatar: 1
+  - General Companion: 1
+
+Cluster 11: unsafe use
+High-level category: Content Safety & System Monitoring
+Top governance tools: usage limits and friction; post-deployment monitoring
+Member labels:
+  - problematic use
+  - unsafe use
+Area counts:
+  - General Companion: 1
+  - Governance: 1
+
+Cluster 19: harmful behavior encouragement
+High-level category: Content Safety & System Monitoring
+Top governance tools: mental health safety standards; user control and complaint channels
+Member labels:
+  - harmful behavior encouragement
+  - inappropriate behavior
+Area counts:
+  - Mental Health Companion: 1
+  - Privacy/Data: 1
+

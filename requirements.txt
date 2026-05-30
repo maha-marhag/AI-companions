@@ -1,0 +1,10 @@
+pandas
+openpyxl
+numpy
+scikit-learn
+matplotlib
+scipy
+plotly
+
+# Optional: enables semantic sentence embeddings instead of the local TF-IDF fallback.
+sentence-transformers
